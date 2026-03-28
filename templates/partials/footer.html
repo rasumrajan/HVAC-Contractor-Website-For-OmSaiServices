@@ -1,0 +1,119 @@
+
+    <!-- Footer Start -->
+   <footer class="premium-footer">
+
+<div class="container">
+
+<!-- TOP -->
+<div class="footer-top">
+
+<div class="footer-about">
+<h2 class="brand">Om Sai Services</h2>
+<p>
+Trusted HVAC solutions provider offering installation, maintenance and repair
+services for residential, commercial and industrial spaces.
+</p>
+</div>
+
+<div class="footer-newsletter">
+<h4>Newsletter</h4>
+<p>Get HVAC tips, updates & offers.</p>
+
+<div class="newsletter-box">
+<input type="email" placeholder="Enter your email">
+<button>Sign Up</button>
+</div>
+
+</div>
+
+</div>
+
+<div class="footer-divider"></div>
+
+<!-- LINKS -->
+<div class="footer-grid">
+
+<div>
+<h5>Get In Touch</h5>
+<p>Patliputra Colony, Patna</p>
+<p>+91 097646 57631</p>
+<p>enquiry@omsaips.com</p>
+</div>
+
+<div>
+<h5>Our Services</h5>
+<a href="#">AC Installation</a>
+<a href="#">Cooling Services</a>
+<a href="#">Heating Services</a>
+<a href="#">Annual Inspections</a>
+</div>
+
+<div>
+<h5>Quick Links</h5>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+<a href="#">Terms</a>
+</div>
+
+<div>
+<h5>Follow Us</h5>
+<div class="d-flex">
+    <!--<a class="btn btn-square rounded-circle me-1" href=""><i class="fab fa-twitter"></i></a>>-->
+    <a class="btn btn-square rounded-circle me-1" href=""><i class="fab fa-facebook-f"></i></a>
+    <a class="btn btn-square rounded-circle me-1" href=""><i class="fab fa-youtube"></i></a>
+    <!-- <a class="btn btn-square rounded-circle me-1" href=""><i class="fab fa-linkedin-in"></i></a>-->
+</div>
+</div>
+
+</div>
+
+<div class="footer-divider small"></div>
+
+<!-- BOTTOM -->
+<div class="footer-bottom">
+<p>© Om Sai Services — All Rights Reserved</p>
+<span>Designed by Rasum Rajan</span>
+</div>
+
+</div>
+</footer>
+
+    <!-- Footer End -->
+<!-- CONSULTATION POPUP -->
+
+<div id="consultPopup" class="popup-overlay">
+
+<div class="popup-box">
+
+<span class="popup-close" onclick="closePopup()">×</span>
+
+<h3>Get Free Consultation</h3>
+<p>Our HVAC expert will contact you shortly.</p>
+
+{% if messages %}
+{% for message in messages %}
+<div class="alert alert-success">
+    {{ message }}
+</div>
+{% endfor %}
+{% endif %}
+<form class="popup-form" method="POST" action="{% url 'home' %}">
+{% csrf_token %}
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Email Address" required>
+
+<input type="tel" name="mobile" placeholder="Phone Number" pattern="[6-9]{1}[0-9]{9}" maxlength="10" required>
+
+<input type="text" id="serviceField" name="service_type" placeholder="Service" readonly>
+
+<textarea name="message" placeholder="Your Query"></textarea>
+
+<button type="submit">Submit Request</button>
+
+</form>
+
+</div>
+</div>

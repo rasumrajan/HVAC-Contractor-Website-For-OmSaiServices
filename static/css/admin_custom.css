@@ -1,0 +1,10 @@
+/* Hide recent actions panel */
+.recent-actions {
+    display: none !important;
+}
+
+/* Expand dashboard content */
+.content-wrapper .col-lg-9 {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+}

@@ -1,0 +1,39 @@
+<svg width="80" height="80" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- stairs (real steps) -->
+  <path d="M8 48 H22 V40 H36 V32 H50 V24"
+        stroke="#7A7A7A"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- head -->
+  <circle cx="28" cy="18" r="3"
+          stroke="#7A7A7A"
+          stroke-width="2"/>
+
+  <!-- body -->
+  <path d="M28 21 L28 32"
+        stroke="#7A7A7A"
+        stroke-width="2"
+        stroke-linecap="round"/>
+
+  <!-- arm forward -->
+  <path d="M28 25 L36 27"
+        stroke="#7A7A7A"
+        stroke-width="2"
+        stroke-linecap="round"/>
+
+  <!-- back leg -->
+  <path d="M28 32 L22 40"
+        stroke="#7A7A7A"
+        stroke-width="2"
+        stroke-linecap="round"/>
+
+  <!-- front leg on next step -->
+  <path d="M28 32 L38 34"
+        stroke="#7A7A7A"
+        stroke-width="2"
+        stroke-linecap="round"/>
+
+</svg>

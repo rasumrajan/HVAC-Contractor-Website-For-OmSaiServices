@@ -1,0 +1,263 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% load static %}
+<!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container text-center py-5">
+            <h1 class="display-4 text-white animated slideInDown mb-4">About Us</h1>
+            <nav aria-label="breadcrumb animated slideInDown">
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">About</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+    <!--custom template -->
+
+<!--Company Intro-->
+<section class="py-5" style="background:#f4fbf7;">
+
+<div class="container">
+
+<div class="row align-items-center g-5">
+
+<!-- LEFT IMAGE -->
+<div class="col-lg-6 position-relative">
+
+<img src="{{ about.main_image.url }}" class="img-fluid rounded shadow">
+
+<img src="{{ about.circle_image.url }}"
+class="rounded-circle shadow position-absolute"
+style="width:120px; height:120px; object-fit:cover; top:-30px; left:-30px; border:6px solid #fff;">
+
+<div class="position-absolute text-white text-center shadow"
+style="bottom:30px; right:-20px; background:linear-gradient(135deg,#22c55e,#16a34a); padding:20px; border-radius:14px; font-weight:600; opacity:0.8">
+<div style="font-size:26px;">{{ about.years_experience }}+</div>
+Years Experience
+</div>
+
+</div>
+
+<!-- RIGHT CONTENT -->
+<div class="col-lg-6">
+
+<h2 class="fw-bold mb-3" style="color:#065f46;">
+  {{ about.heading }}
+</h2>
+
+<p class="text-muted mb-4">
+  {{ about.description }}
+</p>
+
+<h5 class="fw-semibold mb-3">What we are known for:</h5>
+
+<div class="row g-3">
+
+<div class="row g-4 text-center">
+{% for feature in about.features.all %}
+  <div class="col-6">
+      <div class="feature-card">
+          <img src="{{ feature.icon.url }}" class="feature-icon">
+          <h6>{{ feature.title|linebreaksbr }}</h6>
+      </div>
+  </div>
+{% endfor %}
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+    <!--New Section End-->
+
+    <!--Other New section start -->
+    <section class="story-section py-5">
+<div class="container-fluid px-0">
+
+<div class="row g-0">
+
+<!-- JOURNEY -->
+<div class="col-lg-4 story-card story-journey p-5">
+<h3 class="story-title text-warning">OUR JOURNEY</h3>
+
+<p>
+In 2014, fueled by enthusiasm and driven by excellence, Om Sai Services began its journey.
+Our founding principles emphasized project viability and innovation.
+</p>
+
+<p>
+Today we deliver reliable HVAC solutions across residential,
+commercial and industrial sectors.
+</p>
+
+<div class="story-icon">
+<i class="bi bi-graph-up-arrow">
+  <img src="{% static 'img/about-page/stairsclimb.svg' %}" class="feature-icon">
+</i>
+</div>
+</div>
+
+
+<!-- STANDPOINT -->
+<div class="col-lg-4 story-card story-standpoint p-5">
+<h3 class="story-title">OUR STANDPOINT</h3>
+
+<p>
+We operate with integrity, innovation and reliability.
+Our HVAC solutions support modern infrastructure and critical facilities.
+</p>
+
+<p>
+Our mission is to deliver sustainable cooling infrastructure.
+</p>
+
+<div class="story-icon">
+<i class="bi bi-award"></i>
+</div>
+</div>
+
+
+<!-- VISION -->
+<div class="col-lg-4 story-card story-vision p-5">
+<h3 class="story-title text-primary">OUR VISION</h3>
+
+<p>
+Our vision is to create energy-efficient environments that empower
+businesses and communities.
+</p>
+
+<p>
+We focus on long-term partnerships, innovation and sustainable growth.
+</p>
+
+<div class="story-icon">
+<i class="bi bi-bullseye"></i>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+    <!--Other new section end -->
+
+<!--Thid section -->
+<section class="py-5 bg-light">
+  <div class="container">
+
+    <div class="row align-items-center">
+
+      <!-- IMAGE SIDE -->
+      <div class="col-lg-6">
+        <img src="{% static 'img/about-page/sunset.jpg' %}" class="img-fluid rounded shadow-sm" alt="">
+      </div>
+
+      <!-- CONTENT SIDE -->
+      <div class="col-lg-6">
+
+        <span class="text-success fw-semibold">ABOUT COMPANY</span>
+
+        <h2 class="fw-bold mt-2">
+          250+ Professional HVAC Team
+        </h2>
+
+        <p class="text-muted">
+          A deep understanding of technical expertise, industry know-how and market realities has been our core strengths.
+          We focus on delivering reliable HVAC installation, maintenance and repair services.
+        </p>
+
+        <ul class="list-unstyled mt-3">
+          <li class="mb-2">✔ Certified Technicians</li>
+          <li class="mb-2">✔ Energy Efficient Solutions</li>
+          <li class="mb-2">✔ 24/7 Support</li>
+        </ul>
+
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!--End of the Third Section-->
+
+<!--Fourth section is a counter section -->
+<section class="hvac-stats-section py-5">
+  <div class="container">
+
+    <div class="row text-center align-items-center">
+
+      <div class="col-6 col-lg-3 stat-item">
+        <div class="stat-icon">🏆</div>
+        <h2>10</h2>
+        <p>Years In Industry</p>
+      </div>
+
+      <div class="col-6 col-lg-3 stat-item">
+        <div class="stat-icon">📈</div>
+        <h2>150</h2>
+        <p>Projects Executed</p>
+      </div>
+
+      <div class="col-6 col-lg-3 stat-item">
+        <div class="stat-icon">👥</div>
+        <h2>250</h2>
+        <p>Team Strength</p>
+      </div>
+
+      <div class="col-6 col-lg-3 stat-item">
+        <div class="stat-icon">🌍</div>
+        <h2>15</h2>
+        <p>Geographies Touched</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!--End of fourth section -->
+
+<!--Start of fivth section -->
+
+<section class="hvac-clients py-5">
+  <div class="container text-center">
+
+    <h5 class="text-muted">We Love</h5>
+    <h2 class="fw-bold mb-4">Our Clients</h2>
+
+    <div class="clients-slider">
+      <div class="clients-track">
+        {% for client in clients %}
+            {% if client.website %}
+                <a href="{{ client.website }}" target="_blank">
+                    <img src="{{ client.logo.url }}" alt="{{ client.name }}">
+                </a>
+            {% else %}
+                <img src="{{ client.logo.url }}" alt="{{ client.name }}">
+            {% endif %}
+        {% endfor %}
+
+        <!-- duplicate for smooth loop -->
+        {% for client in clients %}
+            <img src="{{ client.logo.url }}" alt="{{ client.name }}">
+        {% endfor %}
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!--End of Fivth Section-->
+<!--last section -->
+<!--End last section-->
+    <!--custom template end -->
+
+  
+
+ {% endblock %}

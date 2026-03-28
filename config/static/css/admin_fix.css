@@ -1,0 +1,11 @@
+/* Hide Recent Actions panel */
+.recent-actions {
+    display: none !important;
+}
+
+/* Make main dashboard full width */
+.content-wrapper .col-lg-8,
+.content-wrapper .col-lg-9 {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
